@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "SOLAR DRIFT 3D",
+  "short_name": "SolarDrift",
+  "description": "High-speed retro-futuristic 3D endless hover-craft runner.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#09071a",
+  "theme_color": "#09071a",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "SOLAR DRIFT 3D",
+  "description": "High-speed retro-futuristic 3D endless hover-craft runner built in a single self-contained HTML file with custom WebGL shaders and procedural Web Audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
